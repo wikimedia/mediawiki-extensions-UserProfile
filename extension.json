@@ -8,7 +8,7 @@
 	"url": "https://en.wiki.bluespice.com/wiki/Reference:UserProfile",
 	"descriptionmsg": "userprofile-desc",
 	"requires": {
-		"MediaWiki": ">= 1.43.0"
+		"MediaWiki": ">= 1.47.0"
 	},
 	"MessagesDirs": {
 		"UserProfile": "i18n"
